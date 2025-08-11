@@ -1,0 +1,16 @@
+#root {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    height: 900px;
+    flex-wrap: wrap;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: auto;
+    background-color: black;
+    color: white;
+}
